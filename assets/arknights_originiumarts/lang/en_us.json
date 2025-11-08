@@ -1,0 +1,20 @@
+{
+  "origin.arkarts.novice.name": "Novice Arts",
+  "origin.arkarts.novice.description": "Unfortunately, you do not know other Originium Arts, but you have a strong physique.",
+  "origin.arkarts.holy.name": "Holy Arts",
+  "origin.arkarts.holy.description": "You excel at using the power of light. Perhaps you could go to Kazimierz to study?",
+  "origin.arkarts.lightning.name": "Lightning Arts",
+  "origin.arkarts.lightning.description": "You are skilled at harnessing lightning. Perhaps you could go to Sargon to look for a certain person?",
+  "origin.arkarts.fire.name": "Blaze Arts",
+  "origin.arkarts.fire.description": "You have a natural affinity for fire and can go to many places for training.",
+  "origin.arkarts.ender.name": "Ender Arts",
+  "origin.arkarts.ender.description": "You have a natural sensitivity to space, but such Arts are indeed rare. You can only hope to find an operator at Rhodes Island for guidance.",
+  "origin.arkarts.evocation.name": "Evocation Arts",
+  "origin.arkarts.evocation.description": "You are good at summoning other creatures to aid you. Perhaps you should bring a jug of wine and wait for someone in Yan.",
+  "origin.arkarts.blood.name": "Crimson Arts",
+  "origin.arkarts.blood.description": "You are skilled at manipulating blood. Perhaps you should go to Kazdel to study, though it might not be very safe there.",
+  "origin.arkarts.ice.name": "Frost Arts",
+  "origin.arkarts.ice.description": "You prefer cold environments and use frost magic. Perhaps you should try your luck in Ursus or Sami, but it's best to be cautious.",
+  "origin.arkarts.nature.name": "Nature Arts",
+  "origin.arkarts.nature.description": "You excel at connecting with nature and using its power to aid yourself. Perhaps you could go to Victoria for study."
+}

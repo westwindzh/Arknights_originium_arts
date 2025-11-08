@@ -1,0 +1,10 @@
+{
+    "powers": [
+        "arkarts:blood"
+    ],
+    "icon": {
+        "item": "irons_spellbooks:blood_upgrade_orb"
+    },
+    "impact": 0,
+    "order":6
+}

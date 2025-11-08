@@ -1,0 +1,10 @@
+{
+    "powers": [
+        "arkarts:ice"
+    ],
+    "icon": {
+        "item": "irons_spellbooks:ice_upgrade_orb"
+    },
+    "impact": 0,
+    "order":2
+}

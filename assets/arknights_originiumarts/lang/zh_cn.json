@@ -1,0 +1,20 @@
+{
+  "origin.arkarts.novice.name":"无技艺",
+  "origin.arkarts.novice.description":"很遗憾，你不会其他源石技艺，但是你的体质很强。",
+  "origin.arkarts.holy.name":"神圣技艺",
+  "origin.arkarts.holy.description":"你擅长于使用光明之力，或许可以去卡西米尔学习一下？",
+  "origin.arkarts.lightning.name":"雷霆技艺",
+  "origin.arkarts.lightning.description":"你擅长于驾驭雷电，或许可以去萨尔贡找一下那个人？",
+  "origin.arkarts.fire.name":"赤焰技艺",
+  "origin.arkarts.fire.description":"你天生喜欢火焰，可以去很多地方进修。",
+  "origin.arkarts.ender.name":"末影技艺",
+  "origin.arkarts.ender.description":"你天生对于空间较为敏感，但是此类技艺确实罕见，只能希望在罗德岛处能找到干员对你指导了。",
+  "origin.arkarts.evocation.name":"唤魔技艺",
+  "origin.arkarts.evocation.description":"你擅长于召唤其他生物来帮助你，或许可以带一壶酒，去炎国等一个人。",
+  "origin.arkarts.blood.name":"猩红技艺",
+  "origin.arkarts.blood.description":"你擅长于操纵血液，或许应该去卡兹戴尔学习一下，当然，那里可能不太安全。",
+  "origin.arkarts.ice.name":"冰霜技艺",
+  "origin.arkarts.ice.description":"你喜欢寒冷的环境，使用冰霜魔法，也许应该去乌萨斯或萨米碰碰运气，当然，最好注意安全。",
+  "origin.arkarts.nature.name":"自然技艺",
+  "origin.arkarts.nature.description":"你擅长于和自然解除，利用自然的力量帮助自己，或许可以去维多利亚进行学习。"
+}

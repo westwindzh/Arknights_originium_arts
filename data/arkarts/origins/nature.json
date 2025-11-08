@@ -1,0 +1,10 @@
+{
+    "powers": [
+        "arkarts:nature"
+    ],
+    "icon": {
+        "item": "irons_spellbooks:nature_upgrade_orb"
+    },
+    "impact": 0,
+    "order":8
+}

@@ -1,0 +1,10 @@
+{
+    "powers": [
+        "arkarts:lightning"
+    ],
+    "icon": {
+        "item": "irons_spellbooks:lightning_upgrade_orb"
+    },
+    "impact": 0,
+    "order":3
+}

@@ -1,0 +1,10 @@
+{
+    "powers": [
+        "arkarts:ender"
+    ],
+    "icon": {
+        "item": "irons_spellbooks:ender_upgrade_orb"
+    },
+    "impact": 0,
+    "order":5
+}

@@ -1,0 +1,22 @@
+{
+  "order": 2,
+  "enabled": true,
+  "origins": [
+        "arkarts:blood",
+        "arkarts:eldritch",
+        "arkarts:ender",
+        "arkarts:evocation",
+        "arkarts:fire",
+        "arkarts:holy",
+        "arkarts:ice",
+        "arkarts:lightning",
+        "arkarts:nature",
+        "arkarts:novice"
+    ],
+  "enabled": true,
+  "name":"Originium Arts",
+  "allow_random": true,
+  "replace": true,
+  "hidden": false
+
+}

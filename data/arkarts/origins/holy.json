@@ -1,0 +1,10 @@
+{
+    "powers": [
+        "arkarts:holy"
+    ],
+    "icon": {
+        "item": "irons_spellbooks:holy_upgrade_orb"
+    },
+    "impact": 0,
+    "order":4
+}
